@@ -1,0 +1,4 @@
+version: 0.23.0
+tag: v0.23.0
+source: cloudposse/terraform-aws-iam-role
+registry: https://registry.terraform.io/modules/cloudposse/iam-role/aws/0.23.0
